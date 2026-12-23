@@ -1,1 +1,20 @@
-
+name: WinterSettings
+options:
+  bundleIdPrefix: com.example
+  deploymentTarget:
+    iOS: "16.0"
+targets:
+  WinterSettings:
+    type: application
+    platform: iOS
+    sources:
+      - path: .
+        excludes:
+          - .github
+          - project.yml
+          - README.md
+    settings:
+      base:
+        PRODUCT_BUNDLE_IDENTIFIER: com.example.wintersettings
+        INFOPLIST_KEY_UILaunchScreen_Generation: YES
+        SWIFT_VERSION: "5.9"
